@@ -1,0 +1,65 @@
+//virtual method
+import java.io.*;
+class bank
+{
+    public void atm( )
+     {
+            System.out.println("pin");
+      }
+      public void slip( )
+      {
+            System.out.println("account book");
+      }
+      public void gpay( )
+      {
+            System.out.println("scanner");
+       }
+}
+class cash extends bank
+{
+     public void atm( )
+     {
+           System.out.println("cash withdraw");
+     }
+}
+class virtual2
+{
+      public static void main(String[]args)
+      {
+        bank b1=new cash( );
+        b1.atm( );
+        b1.slip( );
+        b1.gpay( );
+        }
+}
+--------------------------------------------------------------------------------------
+//abstract method
+import java.io.*;
+abstract class library
+{
+    public abstract void borrow();
+    public abstract void returns();
+}
+class student extends library
+{
+    public void borrow()
+    {
+        System.out.println("Book borrowed");
+    }
+    public void returns()
+    {
+        System.out.println("Book returned");
+    }
+}
+class demos
+{
+    public static void main(String[]args)
+    {
+        library l1 = new student();
+        l1.borrow();
+        l1.returns();
+    }
+}
+
+  
+       
